@@ -1,0 +1,9 @@
+{
+  "name": "sde-assignment-nov-2025",
+  "version": "1.0.0",
+  "description": "NodeJS module to merge discontinuous time ranges based on a given threshold.",
+  "main": "my-module.js",
+  "type": "commonjs",
+  "author": "Aman Sharma",
+  "license": "MIT"
+}
